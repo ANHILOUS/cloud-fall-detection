@@ -6,7 +6,6 @@ import requests
 import json     
 
 # --- AWS CONFIGURATION ---
-# Paste your API Gateway Invoke URL here
 API_URL = "https://3yp2vy0r7h.execute-api.us-east-1.amazonaws.com/PROD"
 
 # Cooldown timer to prevent API spam (sends max 1 alert per 10 seconds)

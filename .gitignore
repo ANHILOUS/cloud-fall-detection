@@ -1,0 +1,16 @@
+# Mac System Files
+.DS_Store
+
+# Python Caches
+__pycache__/
+*.pyc
+
+# Machine Learning Models (Too big for GitHub)
+*.keras
+*.h5
+*.pb
+
+# Datasets (Too big for GitHub)
+cnn_dataset/
+custom_dataset/
+*.zip

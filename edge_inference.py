@@ -6,7 +6,7 @@ import requests
 import json     
 
 # --- AWS CONFIGURATION ---
-API_URL = "https://3yp2vy0r7h.execute-api.us-east-1.amazonaws.com/PROD"
+API_URL = "replace with yours"
 
 # Cooldown timer to prevent API spam (sends max 1 alert per 10 seconds)
 last_alert_time = 0  
@@ -68,7 +68,6 @@ while True:
             last_alert_time = current_time
         except Exception as e:
             print(f"Failed to connect to AWS: {e}")
-    # -----------------------------
 
     # 3. Calculate Inference Speed
     inference_ms = (time.time() - start_time) * 1000
